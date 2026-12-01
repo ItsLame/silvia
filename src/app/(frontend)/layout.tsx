@@ -3,6 +3,7 @@ import "@/styles/globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import Providers from "@/components/Providers";
+import VersionBanner from "@/components/VersionBanner";
 
 export const metadata: Metadata = {
   title: "Silvia Tan - Software Engineer",
@@ -19,6 +20,7 @@ const RootLayout = ({ children }: Readonly<{ children: React.ReactNode }>) => {
       </head>
       <body className="antialiased">
         <Providers>
+          <VersionBanner />
           {children}
         </Providers>
         <Analytics />
